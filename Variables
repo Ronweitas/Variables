@@ -1,0 +1,67 @@
+"""Las variable sirven para guardar datos en memoria.
+Python es un leguaje de tipado dinamico y de tipado fuerte"""
+
+"""para asignar una variable solo hace falta poner esto: nombre_variable = valor, por ejemplo:
+    x = 10, en este caso estamos asignando el valor 10 a la variable x, y el tipo de dato de la variable x es int, ya que el valor asignado es un numero entero.
+    tambien podemos usar nombre_persona = "Juan", en este caso estamos asignando el valor "Juan" a la variable nombre_persona, y el tipo de dato de la variable nombre_persona es str. """
+
+x = 10
+nombre_persona = "Juan"
+print(nombre_persona)
+print(x)
+
+# fuente: https://www.w3schools.com/python/python_variables.asp
+
+"""print(
+    x + nombre_persona
+)"""  # esto no se puede hacer, ya que no se pueden sumar un numero entero con una cadena de texto, por lo que se produce un error. Para concatenar usamos:
+print(str(x) + nombre_persona)  # en este caso, estamos usando cast.
+
+"""si queremos separar el entero convertido en string del nombre, podemos usar una coma."""
+print(
+    str(x), nombre_persona
+)  # en este caso, estamos usando una coma para separar el entero convertido en string del nombre, el resultado es "10 Juan", con un espacio entre ambos.
+
+"""si queremos sumar dos variables de tipo entero usamos:"""
+
+print(
+    x + 5
+)  # en este caso, estamos sumando el valor de la variable x, que es 10, con el numero entero 5, el resultado es 15.
+
+
+"""si queremos concatenar dos variables de tipo cadena de texto usamos:"""
+print(
+    nombre_persona + " es un buen chico."
+)  # en este caso, estamos concatenando el valor de la variable nombre_persona, que es "Juan", con la cadena de texto " es un buen chico".
+
+"""para reasignar valoren diferentes en una misma variable hacemos lo siguiente:"""
+
+age = 25
+print(age)
+
+age = 30
+print(
+    age
+)  # en este caso, estamos reasignando el valor de la variable age, primero le asignamos el valor 25, y luego le asignamos el valor 30, el resultado es 30, ya que la variable age ahora tiene el valor 30.
+
+
+"""que es el tipado dinamico? el tipado dinamico significa que el tipo de dato de una variable puede cambiar durante la ejecucion del programa. no hay que declararlo explicitamente."""
+nombre = "Emilio"
+print(type(nombre))
+
+nombre = 32
+print(
+    type(nombre)
+)  # en este caso, estamos asignando el valor "Emilio" a la variable nombre, y luego estamos reasignando el valor 32 a la variable nombre, el resultado es <class 'str'> para
+
+"""tipado fuerte: python no permite realizar operaciones entre datos inccompatibles, como string e int, aqui usamos las cadenas formateadas."""
+print(
+    f"hola {nombre_persona}, tienes {age} años"
+)  # en este caso, estamos usando una cadena formateada para concatenar los valores string e int.
+
+"""ahora podemos hacer cualquier tipoo de evualuacion por ejemplop una suma."""
+print(f"hola {nombre_persona}, tienes {age + 5} años")
+
+"""todo esto es un f-string"""
+
+# fuente
